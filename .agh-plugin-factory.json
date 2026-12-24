@@ -1,8 +1,10 @@
 {
   "managedBy": "agh-plugin-factory",
-  "phase": "initializing",
   "packageName": "agh-bloom-theme",
+  "version": "0.35.0",
   "canonicalId": "npm:dsh-bloom-theme@0.35.0",
+  "originRepo": "webkubor/dsh-bloom-theme",
   "sourceDigest": "sha256:8095b1716043cde7b70f5e7064c9ef7c82bb1b21a0da55358016009abd9757a2",
-  "candidateDigest": "sha256:0ebe08510b1e9765d6c4d7c6f3c99599454984f801dc179326072520a43361df"
+  "candidateDigest": "sha256:0ebe08510b1e9765d6c4d7c6f3c99599454984f801dc179326072520a43361df",
+  "updatedAt": "2026-12-24T04:14:20.572Z"
 }

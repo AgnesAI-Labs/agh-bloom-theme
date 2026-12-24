@@ -1,0 +1,860 @@
+{
+  "skins": [
+    {
+      "id": "bloom-cinnabar",
+      "name": "Bloom · 朱砂 Cinnabar",
+      "css": "./skins/bloom-cinnabar/skin.css",
+      "tokens": {
+        "--agnes-brand-primary": {
+          "light": "oklch(55% 0.18 25)",
+          "dark": "oklch(72% 0.12 25)"
+        },
+        "--agnes-brand-mark": {
+          "light": "oklch(55% 0.18 25)",
+          "dark": "oklch(72% 0.12 25)"
+        },
+        "--agnes-brand-focus-ring": {
+          "light": "oklch(55% 0.18 25)",
+          "dark": "oklch(72% 0.12 25)"
+        },
+        "--agnes-brand-emphasis-soft": {
+          "light": "color-mix(in oklch, oklch(55% 0.18 25) 14%, oklch(97% 0.005 25))",
+          "dark": "color-mix(in oklch, oklch(72% 0.12 25) 16%, oklch(28% 0.02 25))"
+        },
+        "--agnes-text-primary": {
+          "light": "oklch(25% 0.02 25)",
+          "dark": "oklch(96% 0.01 25)"
+        },
+        "--agnes-text-secondary": {
+          "light": "color-mix(in oklch, oklch(25% 0.02 25) 62%, oklch(97% 0.005 25))",
+          "dark": "color-mix(in oklch, oklch(96% 0.01 25) 66%, oklch(28% 0.02 25))"
+        },
+        "--agnes-text-tertiary": {
+          "light": "color-mix(in oklch, oklch(25% 0.02 25) 42%, oklch(97% 0.005 25))",
+          "dark": "color-mix(in oklch, oklch(96% 0.01 25) 46%, oklch(28% 0.02 25))"
+        },
+        "--agnes-bg-page": {
+          "light": "oklch(97% 0.005 25)",
+          "dark": "oklch(28% 0.02 25)"
+        },
+        "--agnes-bg-surface": {
+          "light": "oklch(95% 0.005 25)",
+          "dark": "oklch(34% 0.02 25)"
+        },
+        "--agnes-bg-card": {
+          "light": "oklch(95% 0.005 25)",
+          "dark": "oklch(34% 0.02 25)"
+        },
+        "--agnes-bg-popover": {
+          "light": "color-mix(in oklch, oklch(95% 0.005 25) 88%, white)",
+          "dark": "color-mix(in oklch, oklch(34% 0.02 25) 88%, black)"
+        },
+        "--agnes-bg-subtle": {
+          "light": "oklch(92% 0.005 25)",
+          "dark": "oklch(40% 0.02 25)"
+        },
+        "--agnes-bg-group": {
+          "light": "oklch(92% 0.005 25)",
+          "dark": "oklch(40% 0.02 25)"
+        },
+        "--agnes-bg-hover": {
+          "light": "oklch(92% 0.005 25)",
+          "dark": "color-mix(in oklch, oklch(40% 0.02 25) 92%, white)"
+        },
+        "--agnes-bg-selected": {
+          "light": "color-mix(in oklch, oklch(55% 0.18 25) 16%, oklch(95% 0.005 25))",
+          "dark": "color-mix(in oklch, oklch(72% 0.12 25) 18%, oklch(34% 0.02 25))"
+        },
+        "--agnes-bg-user-bubble": {
+          "light": "oklch(92% 0.005 25)",
+          "dark": "oklch(40% 0.02 25)"
+        },
+        "--agnes-bg-app-sidebar": {
+          "light": "color-mix(in oklch, oklch(95% 0.005 25) 97%, oklch(97% 0.005 25))",
+          "dark": "color-mix(in oklch, oklch(28% 0.02 25) 96%, black)"
+        },
+        "--agnes-bg-app-content": {
+          "light": "oklch(97% 0.005 25)",
+          "dark": "oklch(28% 0.02 25)"
+        },
+        "--agnes-input-surface": {
+          "light": "oklch(95% 0.005 25)",
+          "dark": "oklch(34% 0.02 25)"
+        },
+        "--agnes-input-border": {
+          "light": "color-mix(in oklch, oklch(25% 0.02 25) 18%, oklch(97% 0.005 25))",
+          "dark": "color-mix(in oklch, oklch(96% 0.01 25) 22%, oklch(28% 0.02 25))"
+        },
+        "--agnes-line-primary": {
+          "light": "color-mix(in oklch, oklch(25% 0.02 25) 22%, oklch(97% 0.005 25))",
+          "dark": "color-mix(in oklch, oklch(96% 0.01 25) 26%, oklch(28% 0.02 25))"
+        },
+        "--agnes-line-hairline": {
+          "light": "color-mix(in oklch, oklch(25% 0.02 25) 12%, oklch(97% 0.005 25))",
+          "dark": "color-mix(in oklch, oklch(96% 0.01 25) 14%, oklch(28% 0.02 25))"
+        },
+        "--agnes-button-primary-bg": {
+          "light": "oklch(55% 0.18 25)",
+          "dark": "oklch(72% 0.12 25)"
+        },
+        "--agnes-button-primary-content": {
+          "light": "oklch(97% 0.005 25)",
+          "dark": "oklch(28% 0.02 25)"
+        },
+        "--agnes-switch-track": {
+          "light": "oklch(92% 0.005 25)",
+          "dark": "oklch(40% 0.02 25)"
+        }
+      }
+    },
+    {
+      "id": "bloom-dawn",
+      "name": "Bloom · 粉霞 Dawn",
+      "css": "./skins/bloom-dawn/skin.css",
+      "tokens": {
+        "--agnes-brand-primary": {
+          "light": "oklch(51% 0.15 8)",
+          "dark": "oklch(78% 0.13 8)"
+        },
+        "--agnes-brand-mark": {
+          "light": "oklch(51% 0.15 8)",
+          "dark": "oklch(78% 0.13 8)"
+        },
+        "--agnes-brand-focus-ring": {
+          "light": "oklch(51% 0.15 8)",
+          "dark": "oklch(78% 0.13 8)"
+        },
+        "--agnes-brand-emphasis-soft": {
+          "light": "color-mix(in oklch, oklch(51% 0.15 8) 14%, oklch(98% 0.006 8))",
+          "dark": "color-mix(in oklch, oklch(78% 0.13 8) 16%, oklch(24% 0.012 8))"
+        },
+        "--agnes-text-primary": {
+          "light": "oklch(24% 0.013 8)",
+          "dark": "oklch(96% 0.007 8)"
+        },
+        "--agnes-text-secondary": {
+          "light": "color-mix(in oklch, oklch(24% 0.013 8) 62%, oklch(98% 0.006 8))",
+          "dark": "color-mix(in oklch, oklch(96% 0.007 8) 66%, oklch(24% 0.012 8))"
+        },
+        "--agnes-text-tertiary": {
+          "light": "color-mix(in oklch, oklch(24% 0.013 8) 42%, oklch(98% 0.006 8))",
+          "dark": "color-mix(in oklch, oklch(96% 0.007 8) 46%, oklch(24% 0.012 8))"
+        },
+        "--agnes-bg-page": {
+          "light": "oklch(98% 0.006 8)",
+          "dark": "oklch(24% 0.012 8)"
+        },
+        "--agnes-bg-surface": {
+          "light": "oklch(95.8% 0.009 8)",
+          "dark": "oklch(30% 0.017 8)"
+        },
+        "--agnes-bg-card": {
+          "light": "oklch(95.8% 0.009 8)",
+          "dark": "oklch(30% 0.017 8)"
+        },
+        "--agnes-bg-popover": {
+          "light": "color-mix(in oklch, oklch(95.8% 0.009 8) 88%, white)",
+          "dark": "color-mix(in oklch, oklch(30% 0.017 8) 88%, black)"
+        },
+        "--agnes-bg-subtle": {
+          "light": "oklch(93% 0.011 8)",
+          "dark": "oklch(36% 0.021 8)"
+        },
+        "--agnes-bg-group": {
+          "light": "oklch(93% 0.011 8)",
+          "dark": "oklch(36% 0.021 8)"
+        },
+        "--agnes-bg-hover": {
+          "light": "oklch(93% 0.011 8)",
+          "dark": "color-mix(in oklch, oklch(36% 0.021 8) 92%, white)"
+        },
+        "--agnes-bg-selected": {
+          "light": "color-mix(in oklch, oklch(51% 0.15 8) 16%, oklch(95.8% 0.009 8))",
+          "dark": "color-mix(in oklch, oklch(78% 0.13 8) 18%, oklch(30% 0.017 8))"
+        },
+        "--agnes-bg-user-bubble": {
+          "light": "oklch(93% 0.011 8)",
+          "dark": "oklch(36% 0.021 8)"
+        },
+        "--agnes-bg-app-sidebar": {
+          "light": "color-mix(in oklch, oklch(95.8% 0.009 8) 97%, oklch(98% 0.006 8))",
+          "dark": "color-mix(in oklch, oklch(24% 0.012 8) 96%, black)"
+        },
+        "--agnes-bg-app-content": {
+          "light": "oklch(98% 0.006 8)",
+          "dark": "oklch(24% 0.012 8)"
+        },
+        "--agnes-input-surface": {
+          "light": "oklch(95.8% 0.009 8)",
+          "dark": "oklch(30% 0.017 8)"
+        },
+        "--agnes-input-border": {
+          "light": "color-mix(in oklch, oklch(24% 0.013 8) 18%, oklch(98% 0.006 8))",
+          "dark": "color-mix(in oklch, oklch(96% 0.007 8) 22%, oklch(24% 0.012 8))"
+        },
+        "--agnes-line-primary": {
+          "light": "color-mix(in oklch, oklch(24% 0.013 8) 22%, oklch(98% 0.006 8))",
+          "dark": "color-mix(in oklch, oklch(96% 0.007 8) 26%, oklch(24% 0.012 8))"
+        },
+        "--agnes-line-hairline": {
+          "light": "color-mix(in oklch, oklch(24% 0.013 8) 12%, oklch(98% 0.006 8))",
+          "dark": "color-mix(in oklch, oklch(96% 0.007 8) 14%, oklch(24% 0.012 8))"
+        },
+        "--agnes-button-primary-bg": {
+          "light": "oklch(51% 0.15 8)",
+          "dark": "oklch(78% 0.13 8)"
+        },
+        "--agnes-button-primary-content": {
+          "light": "oklch(98% 0.006 8)",
+          "dark": "oklch(24% 0.012 8)"
+        },
+        "--agnes-switch-track": {
+          "light": "oklch(93% 0.011 8)",
+          "dark": "oklch(36% 0.021 8)"
+        }
+      }
+    },
+    {
+      "id": "bloom-tangerine",
+      "name": "Bloom · 橙黄 Tangerine",
+      "css": "./skins/bloom-tangerine/skin.css",
+      "tokens": {
+        "--agnes-brand-primary": {
+          "light": "oklch(55% 0.16 47)",
+          "dark": "oklch(73% 0.17 50)"
+        },
+        "--agnes-brand-mark": {
+          "light": "oklch(55% 0.16 47)",
+          "dark": "oklch(73% 0.17 50)"
+        },
+        "--agnes-brand-focus-ring": {
+          "light": "oklch(55% 0.16 47)",
+          "dark": "oklch(73% 0.17 50)"
+        },
+        "--agnes-brand-emphasis-soft": {
+          "light": "color-mix(in oklch, oklch(55% 0.16 47) 14%, oklch(97.8% 0.005 60))",
+          "dark": "color-mix(in oklch, oklch(73% 0.17 50) 16%, oklch(24% 0.01 50))"
+        },
+        "--agnes-text-primary": {
+          "light": "oklch(24% 0.014 50)",
+          "dark": "oklch(96% 0.006 60)"
+        },
+        "--agnes-text-secondary": {
+          "light": "color-mix(in oklch, oklch(24% 0.014 50) 62%, oklch(97.8% 0.005 60))",
+          "dark": "color-mix(in oklch, oklch(96% 0.006 60) 66%, oklch(24% 0.01 50))"
+        },
+        "--agnes-text-tertiary": {
+          "light": "color-mix(in oklch, oklch(24% 0.014 50) 42%, oklch(97.8% 0.005 60))",
+          "dark": "color-mix(in oklch, oklch(96% 0.006 60) 46%, oklch(24% 0.01 50))"
+        },
+        "--agnes-bg-page": {
+          "light": "oklch(97.8% 0.005 60)",
+          "dark": "oklch(24% 0.01 50)"
+        },
+        "--agnes-bg-surface": {
+          "light": "oklch(95.8% 0.006 60)",
+          "dark": "oklch(30% 0.012 50)"
+        },
+        "--agnes-bg-card": {
+          "light": "oklch(95.8% 0.006 60)",
+          "dark": "oklch(30% 0.012 50)"
+        },
+        "--agnes-bg-popover": {
+          "light": "color-mix(in oklch, oklch(95.8% 0.006 60) 88%, white)",
+          "dark": "color-mix(in oklch, oklch(30% 0.012 50) 88%, black)"
+        },
+        "--agnes-bg-subtle": {
+          "light": "oklch(93% 0.008 58)",
+          "dark": "oklch(36% 0.015 50)"
+        },
+        "--agnes-bg-group": {
+          "light": "oklch(93% 0.008 58)",
+          "dark": "oklch(36% 0.015 50)"
+        },
+        "--agnes-bg-hover": {
+          "light": "oklch(93% 0.008 58)",
+          "dark": "color-mix(in oklch, oklch(36% 0.015 50) 92%, white)"
+        },
+        "--agnes-bg-selected": {
+          "light": "color-mix(in oklch, oklch(55% 0.16 47) 16%, oklch(95.8% 0.006 60))",
+          "dark": "color-mix(in oklch, oklch(73% 0.17 50) 18%, oklch(30% 0.012 50))"
+        },
+        "--agnes-bg-user-bubble": {
+          "light": "oklch(93% 0.008 58)",
+          "dark": "oklch(36% 0.015 50)"
+        },
+        "--agnes-bg-app-sidebar": {
+          "light": "color-mix(in oklch, oklch(95.8% 0.006 60) 97%, oklch(97.8% 0.005 60))",
+          "dark": "color-mix(in oklch, oklch(24% 0.01 50) 96%, black)"
+        },
+        "--agnes-bg-app-content": {
+          "light": "oklch(97.8% 0.005 60)",
+          "dark": "oklch(24% 0.01 50)"
+        },
+        "--agnes-input-surface": {
+          "light": "oklch(95.8% 0.006 60)",
+          "dark": "oklch(30% 0.012 50)"
+        },
+        "--agnes-input-border": {
+          "light": "color-mix(in oklch, oklch(24% 0.014 50) 18%, oklch(97.8% 0.005 60))",
+          "dark": "color-mix(in oklch, oklch(96% 0.006 60) 22%, oklch(24% 0.01 50))"
+        },
+        "--agnes-line-primary": {
+          "light": "color-mix(in oklch, oklch(24% 0.014 50) 22%, oklch(97.8% 0.005 60))",
+          "dark": "color-mix(in oklch, oklch(96% 0.006 60) 26%, oklch(24% 0.01 50))"
+        },
+        "--agnes-line-hairline": {
+          "light": "color-mix(in oklch, oklch(24% 0.014 50) 12%, oklch(97.8% 0.005 60))",
+          "dark": "color-mix(in oklch, oklch(96% 0.006 60) 14%, oklch(24% 0.01 50))"
+        },
+        "--agnes-button-primary-bg": {
+          "light": "oklch(55% 0.16 47)",
+          "dark": "oklch(73% 0.17 50)"
+        },
+        "--agnes-button-primary-content": {
+          "light": "oklch(97.8% 0.005 60)",
+          "dark": "oklch(24% 0.01 50)"
+        },
+        "--agnes-switch-track": {
+          "light": "oklch(93% 0.008 58)",
+          "dark": "oklch(36% 0.015 50)"
+        }
+      }
+    },
+    {
+      "id": "bloom-aurora",
+      "name": "Bloom · 落霞 Afterglow",
+      "css": "./skins/bloom-aurora/skin.css",
+      "tokens": {
+        "--agnes-brand-primary": {
+          "light": "oklch(55% 0.145 72)",
+          "dark": "oklch(80% 0.13 72)"
+        },
+        "--agnes-brand-mark": {
+          "light": "oklch(55% 0.145 72)",
+          "dark": "oklch(80% 0.13 72)"
+        },
+        "--agnes-brand-focus-ring": {
+          "light": "oklch(55% 0.145 72)",
+          "dark": "oklch(80% 0.13 72)"
+        },
+        "--agnes-brand-emphasis-soft": {
+          "light": "color-mix(in oklch, oklch(55% 0.145 72) 14%, oklch(98% 0.004 72))",
+          "dark": "color-mix(in oklch, oklch(80% 0.13 72) 16%, oklch(24.5% 0.008 70))"
+        },
+        "--agnes-text-primary": {
+          "light": "oklch(24% 0.012 72)",
+          "dark": "oklch(95% 0.005 72)"
+        },
+        "--agnes-text-secondary": {
+          "light": "color-mix(in oklch, oklch(24% 0.012 72) 62%, oklch(98% 0.004 72))",
+          "dark": "color-mix(in oklch, oklch(95% 0.005 72) 66%, oklch(24.5% 0.008 70))"
+        },
+        "--agnes-text-tertiary": {
+          "light": "color-mix(in oklch, oklch(24% 0.012 72) 42%, oklch(98% 0.004 72))",
+          "dark": "color-mix(in oklch, oklch(95% 0.005 72) 46%, oklch(24.5% 0.008 70))"
+        },
+        "--agnes-bg-page": {
+          "light": "oklch(98% 0.004 72)",
+          "dark": "oklch(24.5% 0.008 70)"
+        },
+        "--agnes-bg-surface": {
+          "light": "oklch(96.2% 0.005 72)",
+          "dark": "oklch(30.5% 0.01 70)"
+        },
+        "--agnes-bg-card": {
+          "light": "oklch(96.2% 0.005 72)",
+          "dark": "oklch(30.5% 0.01 70)"
+        },
+        "--agnes-bg-popover": {
+          "light": "color-mix(in oklch, oklch(96.2% 0.005 72) 88%, white)",
+          "dark": "color-mix(in oklch, oklch(30.5% 0.01 70) 88%, black)"
+        },
+        "--agnes-bg-subtle": {
+          "light": "oklch(93.4% 0.007 72)",
+          "dark": "oklch(36.5% 0.012 70)"
+        },
+        "--agnes-bg-group": {
+          "light": "oklch(93.4% 0.007 72)",
+          "dark": "oklch(36.5% 0.012 70)"
+        },
+        "--agnes-bg-hover": {
+          "light": "oklch(93.4% 0.007 72)",
+          "dark": "color-mix(in oklch, oklch(36.5% 0.012 70) 92%, white)"
+        },
+        "--agnes-bg-selected": {
+          "light": "color-mix(in oklch, oklch(55% 0.145 72) 16%, oklch(96.2% 0.005 72))",
+          "dark": "color-mix(in oklch, oklch(80% 0.13 72) 18%, oklch(30.5% 0.01 70))"
+        },
+        "--agnes-bg-user-bubble": {
+          "light": "oklch(93.4% 0.007 72)",
+          "dark": "oklch(36.5% 0.012 70)"
+        },
+        "--agnes-bg-app-sidebar": {
+          "light": "color-mix(in oklch, oklch(96.2% 0.005 72) 97%, oklch(98% 0.004 72))",
+          "dark": "color-mix(in oklch, oklch(24.5% 0.008 70) 96%, black)"
+        },
+        "--agnes-bg-app-content": {
+          "light": "oklch(98% 0.004 72)",
+          "dark": "oklch(24.5% 0.008 70)"
+        },
+        "--agnes-input-surface": {
+          "light": "oklch(96.2% 0.005 72)",
+          "dark": "oklch(30.5% 0.01 70)"
+        },
+        "--agnes-input-border": {
+          "light": "color-mix(in oklch, oklch(24% 0.012 72) 18%, oklch(98% 0.004 72))",
+          "dark": "color-mix(in oklch, oklch(95% 0.005 72) 22%, oklch(24.5% 0.008 70))"
+        },
+        "--agnes-line-primary": {
+          "light": "color-mix(in oklch, oklch(24% 0.012 72) 22%, oklch(98% 0.004 72))",
+          "dark": "color-mix(in oklch, oklch(95% 0.005 72) 26%, oklch(24.5% 0.008 70))"
+        },
+        "--agnes-line-hairline": {
+          "light": "color-mix(in oklch, oklch(24% 0.012 72) 12%, oklch(98% 0.004 72))",
+          "dark": "color-mix(in oklch, oklch(95% 0.005 72) 14%, oklch(24.5% 0.008 70))"
+        },
+        "--agnes-button-primary-bg": {
+          "light": "oklch(55% 0.145 72)",
+          "dark": "oklch(80% 0.13 72)"
+        },
+        "--agnes-button-primary-content": {
+          "light": "oklch(98% 0.004 72)",
+          "dark": "oklch(24.5% 0.008 70)"
+        },
+        "--agnes-switch-track": {
+          "light": "oklch(93.4% 0.007 72)",
+          "dark": "oklch(36.5% 0.012 70)"
+        }
+      }
+    },
+    {
+      "id": "bloom-stone",
+      "name": "Bloom · 赭石 Stone",
+      "css": "./skins/bloom-stone/skin.css",
+      "tokens": {
+        "--agnes-brand-primary": {
+          "light": "oklch(49.9% 0.06 29)",
+          "dark": "oklch(75% 0.12 30)"
+        },
+        "--agnes-brand-mark": {
+          "light": "oklch(49.9% 0.06 29)",
+          "dark": "oklch(75% 0.12 30)"
+        },
+        "--agnes-brand-focus-ring": {
+          "light": "oklch(49.9% 0.06 29)",
+          "dark": "oklch(75% 0.12 30)"
+        },
+        "--agnes-brand-emphasis-soft": {
+          "light": "color-mix(in oklch, oklch(49.9% 0.06 29) 14%, oklch(95.9% 0.01 25))",
+          "dark": "color-mix(in oklch, oklch(75% 0.12 30) 16%, oklch(20.1% 0.019 30))"
+        },
+        "--agnes-text-primary": {
+          "light": "oklch(25% 0.02 29)",
+          "dark": "oklch(95.9% 0.01 25)"
+        },
+        "--agnes-text-secondary": {
+          "light": "color-mix(in oklch, oklch(25% 0.02 29) 62%, oklch(95.9% 0.01 25))",
+          "dark": "color-mix(in oklch, oklch(95.9% 0.01 25) 66%, oklch(20.1% 0.019 30))"
+        },
+        "--agnes-text-tertiary": {
+          "light": "color-mix(in oklch, oklch(25% 0.02 29) 42%, oklch(95.9% 0.01 25))",
+          "dark": "color-mix(in oklch, oklch(95.9% 0.01 25) 46%, oklch(20.1% 0.019 30))"
+        },
+        "--agnes-bg-page": {
+          "light": "oklch(95.9% 0.01 25)",
+          "dark": "oklch(20.1% 0.019 30)"
+        },
+        "--agnes-bg-surface": {
+          "light": "oklch(94.1% 0.01 33)",
+          "dark": "oklch(27.9% 0.02 28)"
+        },
+        "--agnes-bg-card": {
+          "light": "oklch(94.1% 0.01 33)",
+          "dark": "oklch(27.9% 0.02 28)"
+        },
+        "--agnes-bg-popover": {
+          "light": "color-mix(in oklch, oklch(94.1% 0.01 33) 88%, white)",
+          "dark": "color-mix(in oklch, oklch(27.9% 0.02 28) 88%, black)"
+        },
+        "--agnes-bg-subtle": {
+          "light": "oklch(91% 0.01 33)",
+          "dark": "oklch(33.9% 0.03 28)"
+        },
+        "--agnes-bg-group": {
+          "light": "oklch(91% 0.01 33)",
+          "dark": "oklch(33.9% 0.03 28)"
+        },
+        "--agnes-bg-hover": {
+          "light": "oklch(91% 0.01 33)",
+          "dark": "color-mix(in oklch, oklch(33.9% 0.03 28) 92%, white)"
+        },
+        "--agnes-bg-selected": {
+          "light": "color-mix(in oklch, oklch(49.9% 0.06 29) 16%, oklch(94.1% 0.01 33))",
+          "dark": "color-mix(in oklch, oklch(75% 0.12 30) 18%, oklch(27.9% 0.02 28))"
+        },
+        "--agnes-bg-user-bubble": {
+          "light": "oklch(91% 0.01 33)",
+          "dark": "oklch(33.9% 0.03 28)"
+        },
+        "--agnes-bg-app-sidebar": {
+          "light": "color-mix(in oklch, oklch(94.1% 0.01 33) 97%, oklch(95.9% 0.01 25))",
+          "dark": "color-mix(in oklch, oklch(20.1% 0.019 30) 96%, black)"
+        },
+        "--agnes-bg-app-content": {
+          "light": "oklch(95.9% 0.01 25)",
+          "dark": "oklch(20.1% 0.019 30)"
+        },
+        "--agnes-input-surface": {
+          "light": "oklch(94.1% 0.01 33)",
+          "dark": "oklch(27.9% 0.02 28)"
+        },
+        "--agnes-input-border": {
+          "light": "color-mix(in oklch, oklch(25% 0.02 29) 18%, oklch(95.9% 0.01 25))",
+          "dark": "color-mix(in oklch, oklch(95.9% 0.01 25) 22%, oklch(20.1% 0.019 30))"
+        },
+        "--agnes-line-primary": {
+          "light": "color-mix(in oklch, oklch(25% 0.02 29) 22%, oklch(95.9% 0.01 25))",
+          "dark": "color-mix(in oklch, oklch(95.9% 0.01 25) 26%, oklch(20.1% 0.019 30))"
+        },
+        "--agnes-line-hairline": {
+          "light": "color-mix(in oklch, oklch(25% 0.02 29) 12%, oklch(95.9% 0.01 25))",
+          "dark": "color-mix(in oklch, oklch(95.9% 0.01 25) 14%, oklch(20.1% 0.019 30))"
+        },
+        "--agnes-button-primary-bg": {
+          "light": "oklch(49.9% 0.06 29)",
+          "dark": "oklch(75% 0.12 30)"
+        },
+        "--agnes-button-primary-content": {
+          "light": "oklch(95.9% 0.01 25)",
+          "dark": "oklch(20.1% 0.019 30)"
+        },
+        "--agnes-switch-track": {
+          "light": "oklch(91% 0.01 33)",
+          "dark": "oklch(33.9% 0.03 28)"
+        }
+      }
+    },
+    {
+      "id": "bloom-amber",
+      "name": "Bloom · 琥珀 Amber",
+      "css": "./skins/bloom-amber/skin.css",
+      "tokens": {
+        "--agnes-brand-primary": {
+          "light": "oklch(55.5% 0.12 70)",
+          "dark": "oklch(78% 0.11 70)"
+        },
+        "--agnes-brand-mark": {
+          "light": "oklch(55.5% 0.12 70)",
+          "dark": "oklch(78% 0.11 70)"
+        },
+        "--agnes-brand-focus-ring": {
+          "light": "oklch(55.5% 0.12 70)",
+          "dark": "oklch(78% 0.11 70)"
+        },
+        "--agnes-brand-emphasis-soft": {
+          "light": "color-mix(in oklch, oklch(55.5% 0.12 70) 14%, oklch(97.5% 0.008 74))",
+          "dark": "color-mix(in oklch, oklch(78% 0.11 70) 16%, oklch(26% 0.018 60))"
+        },
+        "--agnes-text-primary": {
+          "light": "oklch(24% 0.02 74)",
+          "dark": "oklch(95% 0.008 70)"
+        },
+        "--agnes-text-secondary": {
+          "light": "color-mix(in oklch, oklch(24% 0.02 74) 62%, oklch(97.5% 0.008 74))",
+          "dark": "color-mix(in oklch, oklch(95% 0.008 70) 66%, oklch(26% 0.018 60))"
+        },
+        "--agnes-text-tertiary": {
+          "light": "color-mix(in oklch, oklch(24% 0.02 74) 42%, oklch(97.5% 0.008 74))",
+          "dark": "color-mix(in oklch, oklch(95% 0.008 70) 46%, oklch(26% 0.018 60))"
+        },
+        "--agnes-bg-page": {
+          "light": "oklch(97.5% 0.008 74)",
+          "dark": "oklch(26% 0.018 60)"
+        },
+        "--agnes-bg-surface": {
+          "light": "oklch(95.6% 0.01 82)",
+          "dark": "oklch(32% 0.020 60)"
+        },
+        "--agnes-bg-card": {
+          "light": "oklch(95.6% 0.01 82)",
+          "dark": "oklch(32% 0.020 60)"
+        },
+        "--agnes-bg-popover": {
+          "light": "color-mix(in oklch, oklch(95.6% 0.01 82) 88%, white)",
+          "dark": "color-mix(in oklch, oklch(32% 0.020 60) 88%, black)"
+        },
+        "--agnes-bg-subtle": {
+          "light": "oklch(93% 0.014 78)",
+          "dark": "oklch(38% 0.022 60)"
+        },
+        "--agnes-bg-group": {
+          "light": "oklch(93% 0.014 78)",
+          "dark": "oklch(38% 0.022 60)"
+        },
+        "--agnes-bg-hover": {
+          "light": "oklch(93% 0.014 78)",
+          "dark": "color-mix(in oklch, oklch(38% 0.022 60) 92%, white)"
+        },
+        "--agnes-bg-selected": {
+          "light": "color-mix(in oklch, oklch(55.5% 0.12 70) 16%, oklch(95.6% 0.01 82))",
+          "dark": "color-mix(in oklch, oklch(78% 0.11 70) 18%, oklch(32% 0.020 60))"
+        },
+        "--agnes-bg-user-bubble": {
+          "light": "oklch(93% 0.014 78)",
+          "dark": "oklch(38% 0.022 60)"
+        },
+        "--agnes-bg-app-sidebar": {
+          "light": "color-mix(in oklch, oklch(95.6% 0.01 82) 97%, oklch(97.5% 0.008 74))",
+          "dark": "color-mix(in oklch, oklch(26% 0.018 60) 96%, black)"
+        },
+        "--agnes-bg-app-content": {
+          "light": "oklch(97.5% 0.008 74)",
+          "dark": "oklch(26% 0.018 60)"
+        },
+        "--agnes-input-surface": {
+          "light": "oklch(95.6% 0.01 82)",
+          "dark": "oklch(32% 0.020 60)"
+        },
+        "--agnes-input-border": {
+          "light": "color-mix(in oklch, oklch(24% 0.02 74) 18%, oklch(97.5% 0.008 74))",
+          "dark": "color-mix(in oklch, oklch(95% 0.008 70) 22%, oklch(26% 0.018 60))"
+        },
+        "--agnes-line-primary": {
+          "light": "color-mix(in oklch, oklch(24% 0.02 74) 22%, oklch(97.5% 0.008 74))",
+          "dark": "color-mix(in oklch, oklch(95% 0.008 70) 26%, oklch(26% 0.018 60))"
+        },
+        "--agnes-line-hairline": {
+          "light": "color-mix(in oklch, oklch(24% 0.02 74) 12%, oklch(97.5% 0.008 74))",
+          "dark": "color-mix(in oklch, oklch(95% 0.008 70) 14%, oklch(26% 0.018 60))"
+        },
+        "--agnes-button-primary-bg": {
+          "light": "oklch(55.5% 0.12 70)",
+          "dark": "oklch(78% 0.11 70)"
+        },
+        "--agnes-button-primary-content": {
+          "light": "oklch(97.5% 0.008 74)",
+          "dark": "oklch(26% 0.018 60)"
+        },
+        "--agnes-switch-track": {
+          "light": "oklch(93% 0.014 78)",
+          "dark": "oklch(38% 0.022 60)"
+        }
+      }
+    },
+    {
+      "id": "bloom-osmanthus",
+      "name": "Bloom · 轻黄 Osmanthus",
+      "css": "./skins/bloom-osmanthus/skin.css",
+      "tokens": {
+        "--agnes-brand-primary": {
+          "light": "oklch(50% 0.12 98)",
+          "dark": "oklch(86% 0.14 98)"
+        },
+        "--agnes-brand-mark": {
+          "light": "oklch(50% 0.12 98)",
+          "dark": "oklch(86% 0.14 98)"
+        },
+        "--agnes-brand-focus-ring": {
+          "light": "oklch(50% 0.12 98)",
+          "dark": "oklch(86% 0.14 98)"
+        },
+        "--agnes-brand-emphasis-soft": {
+          "light": "color-mix(in oklch, oklch(50% 0.12 98) 14%, oklch(97.8% 0.006 95))",
+          "dark": "color-mix(in oklch, oklch(86% 0.14 98) 16%, oklch(24% 0.008 95))"
+        },
+        "--agnes-text-primary": {
+          "light": "oklch(24% 0.014 95)",
+          "dark": "oklch(96% 0.008 95)"
+        },
+        "--agnes-text-secondary": {
+          "light": "color-mix(in oklch, oklch(24% 0.014 95) 62%, oklch(97.8% 0.006 95))",
+          "dark": "color-mix(in oklch, oklch(96% 0.008 95) 66%, oklch(24% 0.008 95))"
+        },
+        "--agnes-text-tertiary": {
+          "light": "color-mix(in oklch, oklch(24% 0.014 95) 42%, oklch(97.8% 0.006 95))",
+          "dark": "color-mix(in oklch, oklch(96% 0.008 95) 46%, oklch(24% 0.008 95))"
+        },
+        "--agnes-bg-page": {
+          "light": "oklch(97.8% 0.006 95)",
+          "dark": "oklch(24% 0.008 95)"
+        },
+        "--agnes-bg-surface": {
+          "light": "oklch(95.8% 0.008 95)",
+          "dark": "oklch(30% 0.012 95)"
+        },
+        "--agnes-bg-card": {
+          "light": "oklch(95.8% 0.008 95)",
+          "dark": "oklch(30% 0.012 95)"
+        },
+        "--agnes-bg-popover": {
+          "light": "color-mix(in oklch, oklch(95.8% 0.008 95) 88%, white)",
+          "dark": "color-mix(in oklch, oklch(30% 0.012 95) 88%, black)"
+        },
+        "--agnes-bg-subtle": {
+          "light": "oklch(93% 0.01 95)",
+          "dark": "oklch(36% 0.015 95)"
+        },
+        "--agnes-bg-group": {
+          "light": "oklch(93% 0.01 95)",
+          "dark": "oklch(36% 0.015 95)"
+        },
+        "--agnes-bg-hover": {
+          "light": "oklch(93% 0.01 95)",
+          "dark": "color-mix(in oklch, oklch(36% 0.015 95) 92%, white)"
+        },
+        "--agnes-bg-selected": {
+          "light": "color-mix(in oklch, oklch(50% 0.12 98) 16%, oklch(95.8% 0.008 95))",
+          "dark": "color-mix(in oklch, oklch(86% 0.14 98) 18%, oklch(30% 0.012 95))"
+        },
+        "--agnes-bg-user-bubble": {
+          "light": "oklch(93% 0.01 95)",
+          "dark": "oklch(36% 0.015 95)"
+        },
+        "--agnes-bg-app-sidebar": {
+          "light": "color-mix(in oklch, oklch(95.8% 0.008 95) 97%, oklch(97.8% 0.006 95))",
+          "dark": "color-mix(in oklch, oklch(24% 0.008 95) 96%, black)"
+        },
+        "--agnes-bg-app-content": {
+          "light": "oklch(97.8% 0.006 95)",
+          "dark": "oklch(24% 0.008 95)"
+        },
+        "--agnes-input-surface": {
+          "light": "oklch(95.8% 0.008 95)",
+          "dark": "oklch(30% 0.012 95)"
+        },
+        "--agnes-input-border": {
+          "light": "color-mix(in oklch, oklch(24% 0.014 95) 18%, oklch(97.8% 0.006 95))",
+          "dark": "color-mix(in oklch, oklch(96% 0.008 95) 22%, oklch(24% 0.008 95))"
+        },
+        "--agnes-line-primary": {
+          "light": "color-mix(in oklch, oklch(24% 0.014 95) 22%, oklch(97.8% 0.006 95))",
+          "dark": "color-mix(in oklch, oklch(96% 0.008 95) 26%, oklch(24% 0.008 95))"
+        },
+        "--agnes-line-hairline": {
+          "light": "color-mix(in oklch, oklch(24% 0.014 95) 12%, oklch(97.8% 0.006 95))",
+          "dark": "color-mix(in oklch, oklch(96% 0.008 95) 14%, oklch(24% 0.008 95))"
+        },
+        "--agnes-button-primary-bg": {
+          "light": "oklch(50% 0.12 98)",
+          "dark": "oklch(86% 0.14 98)"
+        },
+        "--agnes-button-primary-content": {
+          "light": "oklch(97.8% 0.006 95)",
+          "dark": "oklch(24% 0.008 95)"
+        },
+        "--agnes-switch-track": {
+          "light": "oklch(93% 0.01 95)",
+          "dark": "oklch(36% 0.015 95)"
+        }
+      }
+    },
+    {
+      "id": "bloom-mint",
+      "name": "Bloom · 草色 Mint",
+      "css": "./skins/bloom-mint/skin.css",
+      "tokens": {
+        "--agnes-brand-primary": {
+          "light": "oklch(51% 0.10 160)",
+          "dark": "oklch(82% 0.12 160)"
+        },
+        "--agnes-brand-mark": {
+          "light": "oklch(51% 0.10 160)",
+          "dark": "oklch(82% 0.12 160)"
+        },
+        "--agnes-brand-focus-ring": {
+          "light": "oklch(51% 0.10 160)",
+          "dark": "oklch(82% 0.12 160)"
+        },
+        "--agnes-brand-emphasis-soft": {
+          "light": "color-mix(in oklch, oklch(51% 0.10 160) 14%, oklch(97.6% 0.006 160))",
+          "dark": "color-mix(in oklch, oklch(82% 0.12 160) 16%, oklch(24% 0.012 165))"
+        },
+        "--agnes-text-primary": {
+          "light": "oklch(24% 0.015 165)",
+          "dark": "oklch(96% 0.008 160)"
+        },
+        "--agnes-text-secondary": {
+          "light": "color-mix(in oklch, oklch(24% 0.015 165) 62%, oklch(97.6% 0.006 160))",
+          "dark": "color-mix(in oklch, oklch(96% 0.008 160) 66%, oklch(24% 0.012 165))"
+        },
+        "--agnes-text-tertiary": {
+          "light": "color-mix(in oklch, oklch(24% 0.015 165) 42%, oklch(97.6% 0.006 160))",
+          "dark": "color-mix(in oklch, oklch(96% 0.008 160) 46%, oklch(24% 0.012 165))"
+        },
+        "--agnes-bg-page": {
+          "light": "oklch(97.6% 0.006 160)",
+          "dark": "oklch(24% 0.012 165)"
+        },
+        "--agnes-bg-surface": {
+          "light": "oklch(95.6% 0.008 160)",
+          "dark": "oklch(30% 0.015 165)"
+        },
+        "--agnes-bg-card": {
+          "light": "oklch(95.6% 0.008 160)",
+          "dark": "oklch(30% 0.015 165)"
+        },
+        "--agnes-bg-popover": {
+          "light": "color-mix(in oklch, oklch(95.6% 0.008 160) 88%, white)",
+          "dark": "color-mix(in oklch, oklch(30% 0.015 165) 88%, black)"
+        },
+        "--agnes-bg-subtle": {
+          "light": "oklch(92.8% 0.01 160)",
+          "dark": "oklch(36% 0.018 165)"
+        },
+        "--agnes-bg-group": {
+          "light": "oklch(92.8% 0.01 160)",
+          "dark": "oklch(36% 0.018 165)"
+        },
+        "--agnes-bg-hover": {
+          "light": "oklch(92.8% 0.01 160)",
+          "dark": "color-mix(in oklch, oklch(36% 0.018 165) 92%, white)"
+        },
+        "--agnes-bg-selected": {
+          "light": "color-mix(in oklch, oklch(51% 0.10 160) 16%, oklch(95.6% 0.008 160))",
+          "dark": "color-mix(in oklch, oklch(82% 0.12 160) 18%, oklch(30% 0.015 165))"
+        },
+        "--agnes-bg-user-bubble": {
+          "light": "oklch(92.8% 0.01 160)",
+          "dark": "oklch(36% 0.018 165)"
+        },
+        "--agnes-bg-app-sidebar": {
+          "light": "color-mix(in oklch, oklch(95.6% 0.008 160) 97%, oklch(97.6% 0.006 160))",
+          "dark": "color-mix(in oklch, oklch(24% 0.012 165) 96%, black)"
+        },
+        "--agnes-bg-app-content": {
+          "light": "oklch(97.6% 0.006 160)",
+          "dark": "oklch(24% 0.012 165)"
+        },
+        "--agnes-input-surface": {
+          "light": "oklch(95.6% 0.008 160)",
+          "dark": "oklch(30% 0.015 165)"
+        },
+        "--agnes-input-border": {
+          "light": "color-mix(in oklch, oklch(24% 0.015 165) 18%, oklch(97.6% 0.006 160))",
+          "dark": "color-mix(in oklch, oklch(96% 0.008 160) 22%, oklch(24% 0.012 165))"
+        },
+        "--agnes-line-primary": {
+          "light": "color-mix(in oklch, oklch(24% 0.015 165) 22%, oklch(97.6% 0.006 160))",
+          "dark": "color-mix(in oklch, oklch(96% 0.008 160) 26%, oklch(24% 0.012 165))"
+        },
+        "--agnes-line-hairline": {
+          "light": "color-mix(in oklch, oklch(24% 0.015 165) 12%, oklch(97.6% 0.006 160))",
+          "dark": "color-mix(in oklch, oklch(96% 0.008 160) 14%, oklch(24% 0.012 165))"
+        },
+        "--agnes-button-primary-bg": {
+          "light": "oklch(51% 0.10 160)",
+          "dark": "oklch(82% 0.12 160)"
+        },
+        "--agnes-button-primary-content": {
+          "light": "oklch(97.6% 0.006 160)",
+          "dark": "oklch(24% 0.012 165)"
+        },
+        "--agnes-switch-track": {
+          "light": "oklch(92.8% 0.01 160)",
+          "dark": "oklch(36% 0.018 165)"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+/*
+ * Bloom · 青莲 Lavender ——「清水出芙蓉」
+ * 色板来自 Bloom 0.35.0 的 OKLCH 双轨配色：可读轨（accentL/accentD）用于文字、按钮与边框，
+ * 气质轨（morandi 164, 148, 190）只做低透明度氛围层。主色 × 底色对比度在源仓库按 WCAG AA 校准。
+ * 仅改写 AGH 宿主 token 与结构性区域，不触碰状态色与正文排版。
+ */
+
+[data-agnes-region="app"] {
+  background-color: var(--agnes-bg-page);
+  background-image:
+    radial-gradient(120% 80% at 8% -12%, rgba(164, 148, 190, 0.16), transparent 62%),
+    radial-gradient(90% 70% at 100% 0%, rgba(164, 148, 190, 0.08), transparent 58%),
+    linear-gradient(180deg, color-mix(in oklch, var(--agnes-bg-page), white 2%), var(--agnes-bg-page));
+  background-attachment: fixed;
+}
+
+.dark [data-agnes-region="app"] {
+  background-image:
+    radial-gradient(120% 80% at 8% -12%, rgba(164, 148, 190, 0.16), transparent 64%),
+    radial-gradient(90% 70% at 100% 0%, rgba(164, 148, 190, 0.08), transparent 60%),
+    linear-gradient(180deg, color-mix(in oklch, var(--agnes-bg-page), black 6%), var(--agnes-bg-page));
+}
+
+/* 玻璃只作用于结构性区域；正文、消息与代码保持纯色，避免阅读层被模糊干扰。 */
+[data-agnes-region="app"] [data-agnes-region],
+[data-agnes-region="dialog"] {
+  backdrop-filter: blur(18px) saturate(1.06);
+}
+
+[data-agnes-region="rightbar"] {
+  background-color: color-mix(in oklch, var(--agnes-bg-app-sidebar), transparent 8%);
+  border-inline-start: 1px solid var(--agnes-line-hairline);
+}
+
+[data-agnes-region="workbench-right"] {
+  background-color: color-mix(in oklch, var(--agnes-bg-app-sidebar), transparent 12%);
+}
+
+[data-agnes-region="composer"],
+[data-agnes-region="composer-input"] {
+  background-color: color-mix(in oklch, var(--agnes-input-surface), transparent 6%);
+  border: 1px solid var(--agnes-input-border);
+  border-radius: 16px;
+  box-shadow: 0 1px 2px rgba(164, 148, 190, 0.08), inset 0 1px 0 color-mix(in oklch, white 24%, transparent);
+}
+
+[data-agnes-region="approval"] {
+  border-inline-start: 3px solid var(--agnes-brand-primary);
+  background-image: linear-gradient(90deg, color-mix(in oklch, var(--agnes-brand-primary) 10%, transparent), transparent 70%);
+}
+
+@media (prefers-reduced-transparency: reduce), (forced-colors: active) {
+  [data-agnes-region="app"] { background-image: none; }
+  [data-agnes-region="app"] [data-agnes-region],
+  [data-agnes-region="dialog"] { backdrop-filter: none; }
+}

@@ -1,0 +1,90 @@
+{
+  "name": "agh-bloom-theme",
+  "version": "0.35.0",
+  "description": "Bloom 莫兰迪玻璃主题皮肤：15 套中国风 OKLCH 配色（明暗各一档）、按 WCAG AA 校准的主色/底色对比度、玻璃质感与四张壁纸，零运行时依赖。",
+  "type": "module",
+  "exports": "./index.mjs",
+  "license": "MIT",
+  "engines": {
+    "agh": ">=0.1.0 <0.2.0"
+  },
+  "files": [
+    "index.mjs",
+    "extensions",
+    "skills",
+    "README.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "agh",
+    "agh-plugin",
+    "theme",
+    "skin",
+    "oklch",
+    "glassmorphism",
+    "morandi",
+    "accessibility"
+  ],
+  "agnes": {
+    "plugins": [
+      {
+        "id": "ext:bloom/theme-a",
+        "export": "main",
+        "apiRange": "^5.0.0",
+        "runtime": "in-process",
+        "inject": [
+          "skills"
+        ],
+        "capabilities": {
+          "ui": true
+        },
+        "metadata": {
+          "displayName": "Bloom 主题皮肤（第一组）",
+          "summary": "8 套莫兰迪玻璃配色的皮肤描述与两份选色/运维 Skill。",
+          "description": "把 Bloom 的中国风莫兰迪配色与玻璃质感带进 Agnes 工作台：第一组 8 套 OKLCH 配色各自提供浅色与深色两档，主色与底色沿用源仓库按 WCAG AA 校准的对比度，壁纸、氛围渐变与模糊只作用于结构性区域。",
+          "locales": {
+            "zh-CN": {
+              "displayName": "Bloom 主题皮肤（第一组）",
+              "summary": "8 套莫兰迪玻璃配色，明暗双模式，纯数据皮肤。",
+              "description": "把 Bloom 的中国风莫兰迪配色与玻璃质感带进 Agnes 工作台：第一组 8 套 OKLCH 配色各自提供浅色与深色两档，主色与底色沿用源仓库按 WCAG AA 校准的对比度。"
+            }
+          }
+        }
+      },
+      {
+        "id": "ext:bloom/theme-b",
+        "export": "themeBSkins",
+        "apiRange": "^5.0.0",
+        "runtime": "in-process",
+        "capabilities": {
+          "ui": true
+        },
+        "metadata": {
+          "displayName": "Bloom 主题皮肤（第二组）",
+          "summary": "其余 7 套莫兰迪玻璃配色的皮肤描述，与第一组共同组成源仓库的 15 套。",
+          "description": "Bloom 的第二组配色：7 套 OKLCH 皮肤描述，与第一组共同组成源仓库 PALETTE_GROUPS 的 15 套莫兰迪玻璃配色。",
+          "locales": {
+            "zh-CN": {
+              "displayName": "Bloom 主题皮肤（第二组）",
+              "summary": "7 套莫兰迪玻璃配色，明暗双模式，纯数据皮肤。",
+              "description": "Bloom 的第二组配色：7 套 OKLCH 皮肤描述，与第一组共同组成源仓库的 15 套配色。"
+            }
+          }
+        }
+      }
+    ],
+    "clientDescriptors": [
+      {
+        "rowId": "ext:bloom/theme-a",
+        "path": "./extensions/theme-a/agnes.client.json"
+      },
+      {
+        "rowId": "ext:bloom/theme-b",
+        "path": "./extensions/theme-b/agnes.client.json"
+      }
+    ],
+    "provides": [
+      "skills"
+    ]
+  }
+}
